@@ -1,13 +1,21 @@
-# Python
+# ============================================================================
+# Python / ML Project .gitignore
+# ============================================================================
+
+# ---------- Byte-compiled / optimized / DLL files ----------
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-env/
-venv/
+
+# ---------- Virtual environments ----------
 .venv/
+venv/
+env/
 ENV/
+
+# ---------- Distribution / packaging ----------
 build/
 develop-eggs/
 dist/
@@ -24,22 +32,26 @@ wheels/
 .installed.cfg
 *.egg
 
-# Jupyter Notebook
-.ipynb_checkpoints
+# ---------- Jupyter Notebook ----------
+.ipynb_checkpoints/
 */.ipynb_checkpoints/*
 
-# Generated files
+# ---------- Generated artifacts ----------
 *.pkl
 *.png
-*.pdf
 
-# IDE
+# ---------- IDE / Editor ----------
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
-# OS
+# ---------- OS-specific ----------
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# ---------- Miscellaneous ----------
+.agents/
+.gemini/

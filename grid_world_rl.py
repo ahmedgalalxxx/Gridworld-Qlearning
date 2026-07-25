@@ -2,7 +2,7 @@
 Grid World Reinforcement Learning using Q-Learning
 Implementation of Q-learning for autonomous navigation in grid environment.
 
-Author: Bakir
+Author: Ahmed Elgebaly
 Course: Machine Learning Project
 Date: December 2025
 """
