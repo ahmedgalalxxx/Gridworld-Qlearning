@@ -39,6 +39,7 @@ wheels/
 # ---------- Generated artifacts ----------
 *.pkl
 *.png
+!assets/*.png
 
 # ---------- IDE / Editor ----------
 .vscode/
